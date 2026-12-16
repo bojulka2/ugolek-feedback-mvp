@@ -1,7 +1,7 @@
 # Кофейня «Уголёк» — сервис сбора отзывов гостей (MVP)
 
 Репозиторий проекта: <https://gitverse.ru/JuBo/Cafe_Ugolek_clients_anketa>.
-Зеркало на GitHub: <https://github.com/bojulka2-ship-it/ugolek-feedback-mvp>.
+Зеркало на GitHub: <https://github.com/bojulka2/ugolek-feedback-mvp>.
 
 [![Лицензия: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
